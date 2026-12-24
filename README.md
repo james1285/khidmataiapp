@@ -1,10 +1,10 @@
-<img src="KhidmatAI-logo.png" width="110" alt="KhidmatAI logo">
+<img src="KhidmatAI-logo.png" width="110" alt="Niwala logo">
 
-# KhidmatAI
+# Niwala
 
 **Leftover food, shared with people who need it.**
 
-KhidmatAI helps homes, restaurants and wedding halls in Karachi send good leftover food to a nearby NGO. *Khidmat* means service. Made for the Saylani CodeStorm hackathon, on the theme of food and welfare.
+Niwala helps homes, restaurants and wedding halls in Karachi send good leftover food to a nearby NGO. A *niwala* is one bite of food. Made for the Saylani CodeStorm hackathon, on the theme of food and welfare.
 
 ![Home page](docs/home.jpg)
 
