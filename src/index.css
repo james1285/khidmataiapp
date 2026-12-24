@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-urdu: "Segoe UI", "Noto Naskh Arabic", Tahoma, system-ui, sans-serif;
+  --animate-rise: rise .35s ease-out both;
+  --animate-scan: scan 1.1s ease-in-out infinite alternate;
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+  @keyframes scan { from { top: 0; } to { top: calc(100% - 3px); } }
+}
+
+@layer base {
+  html { color-scheme: light; scrollbar-gutter: stable; }
+  body { @apply bg-slate-50 text-slate-800 font-sans antialiased; overflow-x: clip; }
+  button, select, summary, input[type="range"], input[type="checkbox"] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid var(--color-emerald-500); outline-offset: 2px; }
+  [lang="ur"] { letter-spacing: 0; line-height: 1.7; }
+  h1, h2, h3 { text-wrap: balance; }
+}
+
+/* Larger type on projectors and big stage screens. */
+@media (min-width: 1700px) { html { font-size: 19px; } }
+
+/* The first photo moves slowly closer and back. */
+.slow-zoom { animation: slow-zoom 16s ease-in-out infinite alternate; transform-origin: 62% 45%; }
+@keyframes slow-zoom { to { transform: scale(1.09); } }
+.draw { stroke-dasharray: 1; animation: draw .6s ease-out both; }
+@keyframes draw { from { stroke-dashoffset: 1; } }
+
+dialog::backdrop { background: rgb(2 44 34 / .65); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; animation-delay: 0s !important; transition: none !important; }
+  .slow-zoom { animation: none !important; }
+}
+
+/* Print only the certificate. */
+@media print {
+  @page { size: A4 landscape; margin: 12mm; }
+  body { background: #fff; }
+  #root, .no-print { display: none !important; }
+  dialog::backdrop { display: none; }
+  dialog[open] { border-radius: 0 !important; position: static !important; width: 100% !important; max-width: none !important; max-height: none !important; margin: 0 !important; overflow: visible !important; box-shadow: none !important; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
