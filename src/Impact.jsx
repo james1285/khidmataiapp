@@ -55,7 +55,7 @@ function Certificate({ venueId, setVenueId, log, now, onClose }) {
       </div>
       <div className="p-3 sm:p-5">
         <div className="border-4 border-double border-emerald-800 px-4 py-8 text-center sm:px-10">
-          <p className="flex items-center justify-center gap-2 text-lg font-extrabold text-emerald-900"><img src={logo} alt="" className="size-12" /> KhidmatAI <span lang="ur" className="font-semibold text-emerald-700">خدمت</span></p>
+          <p className="flex items-center justify-center gap-2 text-lg font-extrabold text-emerald-900"><img src={logo} alt="" className="size-12" /> Niwala <span lang="ur" className="font-semibold text-emerald-700">نوالہ</span></p>
           <h2 id="cert-title" className="mt-5 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Monthly donor impact certificate</h2>
           <p className="mt-6 text-slate-600">Presented to</p>
           <p className="mt-1 text-2xl font-extrabold text-emerald-800 sm:text-3xl">{venue.name}</p>

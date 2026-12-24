@@ -107,7 +107,7 @@ const en = {
   collects: 'Collects leftover wedding food',
   call: 'Call', map: 'Open map',
   callFirst: 'Please call before you go. Times and places can change.',
-  ngoSource: 'Details come from NGO websites and public listings, checked on 25 December 2026. These NGOs are not partners of KhidmatAI yet.',
+  ngoSource: 'Details come from NGO websites and public listings, checked on 25 December 2026. These NGOs are not partners of Niwala yet.',
   haveFood: 'I have food to give',
 
   another: 'Send more food', rider: 'NGO: confirm the food',
@@ -217,7 +217,7 @@ const ur = {
   collects: 'شادیوں کا بچا ہوا کھانا لیتے ہیں',
   call: 'کال کریں', map: 'نقشہ کھولیں',
   callFirst: 'جانے سے پہلے کال کر لیں۔ وقت اور جگہ بدل سکتے ہیں۔',
-  ngoSource: 'یہ معلومات اداروں کی ویب سائٹس اور عوامی فہرستوں سے لی گئی ہیں، 25 دسمبر 2026 کو دیکھی گئیں۔ یہ ادارے ابھی خدمت اے آئی کے ساتھی نہیں ہیں۔',
+  ngoSource: 'یہ معلومات اداروں کی ویب سائٹس اور عوامی فہرستوں سے لی گئی ہیں، 25 دسمبر 2026 کو دیکھی گئیں۔ یہ ادارے ابھی نوالہ ایپ کے ساتھی نہیں ہیں۔',
   haveFood: 'میرے پاس دینے کے لیے کھانا ہے',
 
   another: 'مزید کھانا بھیجیں', rider: 'ادارہ: کھانے کی تصدیق کریں',

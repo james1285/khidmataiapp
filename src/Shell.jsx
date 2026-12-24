@@ -16,8 +16,8 @@ export const Go = ({ to, go, ...props }) => (
 )
 
 const Brand = ({ go }) => (
-  <Go to="home" go={go} aria-label="KhidmatAI" className="flex shrink-0 items-center gap-2 text-xl font-extrabold tracking-tight">
-    <img src={logo} alt="" className="size-10 shrink-0" /> KhidmatAI <span lang="ur" className="font-semibold text-emerald-300 max-[429px]:hidden lg:max-xl:hidden">خدمت</span>
+  <Go to="home" go={go} aria-label="Niwala" className="flex shrink-0 items-center gap-2 text-xl font-extrabold tracking-tight">
+    <img src={logo} alt="" className="size-10 shrink-0" /> Niwala <span lang="ur" className="font-semibold text-emerald-300 max-[429px]:hidden lg:max-xl:hidden">نوالہ</span>
   </Go>
 )
 

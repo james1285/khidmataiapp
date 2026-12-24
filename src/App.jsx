@@ -32,7 +32,7 @@ function Demo({ lang, setLang, onReset }) {
     addEventListener('hashchange', follow)
     return () => removeEventListener('hashchange', follow)
   }, [])
-  useEffect(() => { document.title = page === 'home' ? 'KhidmatAI' : `${PAGES[lang].nav[page][0]} | KhidmatAI` }, [page, lang])
+  useEffect(() => { document.title = page === 'home' ? 'Niwala' : `${PAGES[lang].nav[page][0]} | Niwala` }, [page, lang])
 
   const live = donations.filter((d) => d.status !== 'delivered').map((d) => enrich(d, now, donations))
     .sort((a, b) => b.priority.score - a.priority.score)

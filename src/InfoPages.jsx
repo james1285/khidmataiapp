@@ -50,6 +50,7 @@ export function Home({ lang, go }) {
     <Page lang={lang}>
       <section className="grid overflow-hidden rounded-2xl bg-emerald-950 text-white shadow-sm lg:grid-cols-[1fr_1.1fr]">
         <div className="flex flex-col justify-center p-6 sm:p-10 xl:p-14">
+          <p className="mb-5 self-start rounded-full bg-amber-300 px-3.5 py-1.5 text-sm font-bold text-emerald-950 sm:px-4 sm:text-base">{t.appLabel}</p>
           <h1 className="animate-rise text-4xl font-extrabold tracking-tight xl:text-5xl xl:leading-tight">{a.heroTitle}</h1>
           <p className="animate-rise mt-4 text-lg text-emerald-100 xl:text-xl" style={{ animationDelay: '.15s' }}>{a.heroText}</p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
