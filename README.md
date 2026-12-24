@@ -33,7 +33,9 @@ It also has a list of NGOs that give free meals, an impact page with a certifica
 
 ## Try it
 
-**Quickest way:** download `KhidmatAI.html` and open it in a browser. Everything works except the live AI photo scan.
+**Live site:** https://khidmatai-github.vercel.app
+
+**Without internet:** download `KhidmatAI.html` and open it in a browser. Everything works except the live AI photo scan.
 
 **With the live AI photo scan:** you need [Node.js](https://nodejs.org) 20.19 or newer (22.12 or newer on version 22).
 
@@ -51,6 +53,8 @@ The app opens at http://localhost:5180. Run the automated tests with `npm test`.
 
 The key stays on the server and is never sent to the browser. Do not upload your `.env` file.
 
+**To put it on Vercel:** import this repository, add `GEMINI_API_KEY` under Settings, Environment Variables, and deploy.
+
 ## Built with
 
 React, Vite, Tailwind CSS, Lucide icons, a small Node.js endpoint and the Google Gemini API. Planned with Spec Kit Plus (see `specs/`) and built with the help of Claude Code.
@@ -58,7 +62,8 @@ React, Vite, Tailwind CSS, Lucide icons, a small Node.js endpoint and the Google
 | Folder | What is inside |
 |---|---|
 | `src/` | The app |
-| `server/` | The photo scan endpoint |
+| `server/` | The photo scan |
+| `api/` | Runs the photo scan on Vercel |
 | `tests/` | Automated tests |
 | `specs/` | Requirements, plans and tasks |
 
